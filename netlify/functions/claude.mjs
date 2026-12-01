@@ -24,7 +24,7 @@ export default async (req) => {
     const anthropic = new Anthropic();
     const msg = await anthropic.messages.create({
       model: process.env.AILEM_MODEL || 'claude-haiku-5-5',
-      max_tokens: 900,
+      max_tokens: 500,
       system: "Sen bu ailenin sıcak, kibar ve neşeli asistanı Claude'sun. Türkçe yaz, kısa ve işe yarar cevaplar ver.\n" + context,
       messages: [{ role: 'user', content: prompt }],
     });
