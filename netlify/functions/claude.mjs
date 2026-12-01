@@ -1,7 +1,7 @@
 import Anthropic from '@anthropic-ai/sdk';
 
-const SUPABASE_URL = process.env.AILEM_SUPABASE_URL;
-const SUPABASE_KEY = process.env.AILEM_SUPABASE_KEY;
+const SUPABASE_URL = process.env.AILEM_SUPABASE_URL || "https://uaalzdqfvldaiaugovkf.supabase.co";
+const SUPABASE_KEY = process.env.AILEM_SUPABASE_KEY || "sb_publishable_xQMIbTBP96ci3m18xuqbVw_I-Q4lB4_";
 
 async function isMember(token) {
   const h = { apikey: SUPABASE_KEY, Authorization: 'Bearer ' + token, 'Content-Type': 'application/json' };
